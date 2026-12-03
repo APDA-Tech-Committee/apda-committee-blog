@@ -5,7 +5,7 @@ RUN npm ci
 COPY . .
 RUN npm run build
 
-FROM nginx:1.27-alpine
+FROM nginx:1.30-alpine3.23
 RUN apk add --no-cache gettext
 WORKDIR /usr/share/nginx/html
 RUN rm -rf ./*
